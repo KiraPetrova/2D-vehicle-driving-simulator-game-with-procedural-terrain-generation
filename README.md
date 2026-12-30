@@ -1,5 +1,7 @@
 # 2D vehicle simulator on procedural terrain
 
+[Coursework report in English (PDF)](docs/report-en.pdf)
+
 Drive a two-wheel car across three hilly tracks and reach the house before the 20-second timer runs out. Each wheel responds separately to the terrain. As the front wheel climbs a ridge, the suspension pitches the chassis before the rear wheel reaches the same slope.
 
 ![Level 1 gameplay showing the car crossing a valley and approaching the finish house](docs/level-1.gif)
@@ -49,8 +51,6 @@ $$
 | 1 | 1,500 | 35,000 | 300 | 20 s |
 | 2 | 1,500 | 35,000 | 2,000 | 20 s |
 | 3 | 400 | 50,000 | 1,500 | 20 s |
-
-Try easing off the throttle before a crest on the third track. Its lower gravity makes jumps last longer.
 
 ## About the project
 
