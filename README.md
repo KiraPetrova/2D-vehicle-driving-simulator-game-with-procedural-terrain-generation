@@ -50,7 +50,7 @@ $$
 | 2 | 1,500 | 35,000 | 2,000 | 20 s |
 | 3 | 400 | 50,000 | 1,500 | 20 s |
 
-Try easing off the throttle before a crest on the third track. Its lower gravity makes jumps last longer. At sustained full throttle the car can leave the visible area and miss the finish.
+Try easing off the throttle before a crest on the third track. Its lower gravity makes jumps last longer.
 
 ## About the project
 
